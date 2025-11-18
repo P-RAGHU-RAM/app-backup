@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginActivity">
+
+    <activity
+        android:id="@+id/loginActivity"
+        android:name="com.ram.attendancev3.activity.LoginActivity"
+        android:label="Login"
+        tools:layout="@layout/activity_login" />
+
+    <activity
+        android:id="@+id/teacherActivity"
+        android:name="com.ram.attendancev3.activity.TeacherActivity"
+        android:label="Teacher Dashboard"
+        tools:layout="@layout/activity_teacher" />
+
+    <activity
+        android:id="@+id/studentActivity"
+        android:name="com.ram.attendancev3.activity.StudentActivity"
+        android:label="Student Dashboard"
+        tools:layout="@layout/activity_student" />
+
+</navigation>
+

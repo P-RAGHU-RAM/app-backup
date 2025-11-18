@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Attendance v3</string>
+    <string name="title_intelligent_attendance_login">Intelligent Attendance Login</string>
+    <string name="hint_user_id">User ID (8 Digits)</string>
+    <string name="hint_password">Password</string>
+    <string name="button_login">Login</string>
+    <string name="button_logout">Logout</string>
+    <string name="title_teacher_dashboard">Teacher Dashboard</string>
+    <string name="title_student_dashboard">Student Dashboard</string>
+    <string name="label_select_subject">Select Subject:</string>
+    <string name="button_start_session_scan">Start Session &amp; Scan</string>
+    <string name="status_ready_to_start">Ready to start</string>
+    <string name="status_waiting_for_session">Waiting for attendance session...</string>
+</resources>
+
